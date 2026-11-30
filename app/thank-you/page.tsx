@@ -3,7 +3,7 @@ import ThankYouTracker from "./ThankYouTracker";
 import { SparklesIcon, CalendarIcon, MapPinIcon } from "@/components/Icons";
 
 export const metadata = {
-  title: "Thank You | Wellness Weekend 2026",
+  title: "Thank You | Wellness Weekend 2027",
   description: "Your order has been confirmed. See you under the midnight sun!",
 };
 
@@ -105,7 +105,7 @@ export default function ThankYou({
         <div className="thankyou-details">
           <div className="thankyou-detail">
             <span className="thankyou-detail-icon"><CalendarIcon size={20} color="var(--aurora)" /></span>
-            <span>August 7–9, 2026</span>
+            <span>2027 · Dates TBA June 2027</span>
           </div>
           <div className="thankyou-detail">
             <span className="thankyou-detail-icon"><MapPinIcon size={20} color="var(--aurora)" /></span>

@@ -4,7 +4,7 @@ import { neon } from "@neondatabase/serverless";
 export const dynamic = "force-dynamic";
 
 const TOTAL = 10;
-const CONFIRMED_SOLD = 2; // Erica Longley + Jonathon Dean — Black Friday purchases
+const CONFIRMED_SOLD = 4; // 4 confirmed Black Friday Earth Pass purchases
 
 export async function GET() {
   try {
